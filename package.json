@@ -1,0 +1,25 @@
+{
+  "name": "@fmk-demo/notice-board-exemplar",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "vite build",
+    "test": "web-test-runner"
+  },
+  "dependencies": {
+    "@lit/context": "^1.1.4",
+    "dayjs": "^1.11.13",
+    "lit": "^3.2.1"
+  },
+  "devDependencies": {
+    "@open-wc/testing": "^4.0.0",
+    "@types/mocha": "^10.0.10",
+    "@web/dev-server-esbuild": "^1.0.2",
+    "@web/test-runner": "^0.19.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.0"
+  }
+}
